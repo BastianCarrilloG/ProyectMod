@@ -1,0 +1,76 @@
+# ===============================
+# FRONTEND (Vite / Node / JS)
+# ===============================
+
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+coverage
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+
+# Cypress
+/cypress/videos/
+/cypress/screenshots/
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ===============================
+# BACKEND (Django / Python)
+# ===============================
+
+# Entorno virtual
+venv/
+
+# Archivos de base de datos
+db.sqlite3
+
+# Archivos de migración automáticos
+*/migrations/
+!*/migrations/__init__.py
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Configuración local
+.env
+.env.*
+
+# ===============================
+# SISTEMA / EDITORES
+# ===============================
+
+# Archivos temporales del sistema
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Archivos de VSCode
+.vscode/
+*.code-workspace
+
+# Archivos de proyecto de Visual Studio
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
